@@ -1,0 +1,36 @@
+{
+  "id": "paper_2026_a_survey_of_security_privacy_and_ethics_of_large_language_mo",
+  "type": "paper",
+  "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom",
+  "authors": [
+    "Joy Bose",
+    "Srinivas Adyapak"
+  ],
+  "date": "2026-11-25",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2611.34868",
+  "url": "https://arxiv.org/abs/2611.34868",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Large Language Models (LLMs) are increasingly integrated into telecommunications for customer service, network analytics, and operational support. While offering efficiency and innovation, their deployment raises critical privacy, security, and ethical challenges due to the uniquely sensitive and longitudinal nature of telecom data. This paper presents a survey of LLM risks and safeguards in telecom context. Our survey introduces a telecom-specific taxonomy linking privacy, security, and ethics with use cases and outlines open research challenges such as longitudinal data privacy, cross-border compliance, and scalable guardrails.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2611.34868"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom?",
+    "Tell me about A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-11-29T04:22:24.739Z",
+    "status": "proposed",
+    "confidence": 0.3,
+    "reason": "Matched keywords: language model, large language model, llm. 2 authors. Categories: cs.CR, cs.AI, cs.CY, cs.CR."
+  }
+}
