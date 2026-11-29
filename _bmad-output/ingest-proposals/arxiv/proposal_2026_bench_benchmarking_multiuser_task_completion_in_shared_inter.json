@@ -1,0 +1,44 @@
+{
+  "id": "paper_2026_bench_benchmarking_multiuser_task_completion_in_shared_inter",
+  "type": "paper",
+  "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+  "authors": [
+    "Qihao Lin",
+    "Guanxu Chen",
+    "Shuhang Zheng",
+    "Xiaoya Lu",
+    "Jingyi Yang",
+    "Terumi Chiba",
+    "Wenyi Yu",
+    "Chao Zhang",
+    "Zhuan Shi",
+    "Jing Shao"
+  ],
+  "date": "2026-11-25",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2611.34920",
+  "url": "https://arxiv.org/abs/2611.34920",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 7,
+  "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\\% tool-free and 65.44\\% tool-augmented success, while open-weight models remain below 20\\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, $μ$-Bench provides a rigorous testbed for shared voice agents.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2611.34920"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents?",
+    "Tell me about $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-11-29T04:22:24.737Z",
+    "status": "proposed",
+    "confidence": 0.5,
+    "reason": "Matched keywords: agent, rag, benchmark. 10 authors. Categories: cs.CL, cs.AI, cs.CL."
+  }
+}

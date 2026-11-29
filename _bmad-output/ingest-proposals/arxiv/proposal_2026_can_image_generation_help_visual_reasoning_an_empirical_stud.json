@@ -1,0 +1,42 @@
+{
+  "id": "paper_2026_can_image_generation_help_visual_reasoning_an_empirical_stud",
+  "type": "paper",
+  "title": "Can image generation help visual reasoning? An empirical study",
+  "authors": [
+    "Xueyang Yu",
+    "Yifan Jing",
+    "Taiming Lu",
+    "Linrong Cai",
+    "Zhipeng Cai",
+    "Yunyang Xiong",
+    "Gabriel Sarch",
+    "Zhuang Liu"
+  ],
+  "date": "2026-11-25",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2611.34935",
+  "url": "https://arxiv.org/abs/2611.34935",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 6,
+  "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten tasks. Two unified models, BAGEL and Janus-Pro-7B, each lose accuracy on eight tasks. On VSTAR, adding a generated image to the same planning hint lowers accuracy by 10.47 points. Repeated image edits yield different outcomes across tasks. ChartQAPro and MathVista stay below their no-generation baselines, while ERQA gains three points after ten edits.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2611.34935"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Can image generation help visual reasoning? An empirical study?",
+    "Tell me about Can image generation help visual reasoning? An empirical study"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-11-29T04:22:24.735Z",
+    "status": "proposed",
+    "confidence": 0.35,
+    "reason": "Matched keywords: language model, multimodal, reasoning. 8 authors. Categories: cs.LG, cs.CL, cs.CV, cs.LG."
+  }
+}

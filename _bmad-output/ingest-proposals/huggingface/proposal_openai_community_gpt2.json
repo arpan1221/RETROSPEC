@@ -16,14 +16,14 @@
   "cultural_impact": "",
   "_meta": {
     "source": "huggingface",
-    "ingested_at": "2026-03-29T01:18:21.397Z",
+    "ingested_at": "2026-11-29T04:22:24.910Z",
     "status": "proposed",
     "confidence": 0.6,
-    "reason": "Very high downloads: 11,681,808. Very high likes: 3151. Trending on HuggingFace.",
+    "reason": "Very high downloads: 32,180,050. Very high likes: 4379. Trending on HuggingFace.",
     "huggingface_id": "openai-community/gpt2",
     "huggingface_url": "https://huggingface.co/openai-community/gpt2",
-    "downloads": 11681808,
-    "likes": 3151,
+    "downloads": 32180050,
+    "likes": 4379,
     "tags": [
       "transformers",
       "pytorch",
@@ -41,8 +41,8 @@
       "license:mit",
       "text-generation-inference",
       "endpoints_compatible",
-      "deploy:azure",
-      "region:us"
+      "region:us",
+      "deploy:azure"
     ]
   }
 }

@@ -1,0 +1,38 @@
+{
+  "id": "model_matterseek_new_materials_reverse_design",
+  "type": "model",
+  "name": "MatterSeek-New-Materials-Reverse-Design",
+  "organization": "org_yuyaotechnology",
+  "release_date": "2026-10-19",
+  "architecture": "unknown",
+  "parameter_count": "unknown",
+  "training_approach": "unknown",
+  "parent_models": [],
+  "child_models": [],
+  "key_innovations": [],
+  "benchmark_highlights": {},
+  "lineage_path": "",
+  "significance": 6,
+  "cultural_impact": "",
+  "_meta": {
+    "source": "huggingface",
+    "ingested_at": "2026-11-29T04:22:24.911Z",
+    "status": "proposed",
+    "confidence": 0.3,
+    "reason": "Very high likes: 3525. Trending on HuggingFace.",
+    "huggingface_id": "YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design",
+    "huggingface_url": "https://huggingface.co/YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design",
+    "downloads": 0,
+    "likes": 3525,
+    "tags": [
+      "physics-driven",
+      "non-LLM",
+      "inverse material design",
+      "text-generation",
+      "zh",
+      "en",
+      "license:other",
+      "region:us"
+    ]
+  }
+}

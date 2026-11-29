@@ -1,0 +1,40 @@
+{
+  "id": "paper_2026_a_gene_informed_benchmark_for_bioscoring_of_pathology_founda",
+  "type": "paper",
+  "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+  "authors": [
+    "Paul Vilars",
+    "Vincent Quoc-Huy Trinh",
+    "Maria Vakalopoulou",
+    "Dimitris Samaras",
+    "Stergios Christodoulidis",
+    "Mahdi S. Hosseini"
+  ],
+  "date": "2026-11-25",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2611.34930",
+  "url": "https://arxiv.org/abs/2611.34930",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 6,
+  "summary": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embeddings into sparse features, which we cluster into a fixed number of groups. BioScore then measures, for each of 52 cell identities defined by marker genes, how specifically one group follows the identity's expression over the tissue. Because the autoencoder training is fully unsupervised, a match shows that the model represents the cell identity from the image alone. We score 8 pathology foundation models and 3 natural-image models. Every pathology model scores above every natural-image model (0.299--0.371 \\vs 0.214--0.232), and paired tests separate three tiers among the pathology models. Unlike a supervised probe, BioScore needs no labels, builds its reference from the data and scores even from few sections, yet it ranks the encoders as a probe does. Its per-identity breakdown indicates which cell identities each encoder captures or misses.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2611.34930"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is A gene informed benchmark for BioScoring of pathology foundation models?",
+    "Tell me about A gene informed benchmark for BioScoring of pathology foundation models"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-11-29T04:22:24.736Z",
+    "status": "proposed",
+    "confidence": 0.35,
+    "reason": "Matched keywords: benchmark, foundation model. 6 authors. Categories: cs.LG, cs.LG."
+  }
+}
