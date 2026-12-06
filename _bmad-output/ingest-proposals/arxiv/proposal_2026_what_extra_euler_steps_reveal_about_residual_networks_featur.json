@@ -1,0 +1,35 @@
+{
+  "id": "paper_2026_what_extra_euler_steps_reveal_about_residual_networks_featur",
+  "type": "paper",
+  "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+  "authors": [
+    "Jaume Ivars Grimalt"
+  ],
+  "date": "2026-12-03",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.06303",
+  "url": "https://arxiv.org/abs/2612.06303",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, which keeps the integration horizon and only refines the resolution. On ConvNeXt, Swin and ResNet, 128-fold refinement costs less than one ImageNet top-1 point, whereas changing the horizon drops accuracy to about 1% and interpolating the weights of consecutive blocks costs 8 to 23 points. A trained stage is therefore a sequence of one ODE per block, not a single ODE with weights that vary smoothly in depth. The refined path also shows how a stage transports its features. In ConvNeXt-T, the nine blocks of stage 3 write nearly orthogonal directions that no later block undoes, so the path turns sharply at every block boundary. When the nine blocks share one set of weights, the same stage becomes a single smooth flow: with 34% fewer parameters it loses 1.40 top-1 points (two runs per model under one recipe), and the frozen later layers of the same network already classify its state at 72.2% after three of the nine blocks, against 32.5% for the standard model. We focus on vision; the probe needs no retraining, and transformer language models, looped ones in particular, are the natural next test. Code: https://github.com/jaume2000/dynamics_skip_nn",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.06303"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages?",
+    "Tell me about What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-06T04:40:44.639Z",
+    "status": "proposed",
+    "confidence": 0.2,
+    "reason": "Matched keywords: transformer, language model. 1 authors. Categories: cs.LG, cs.LG."
+  }
+}
