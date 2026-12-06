@@ -1,0 +1,42 @@
+{
+  "id": "paper_2026_learning_to_learn_experiential_knowledge",
+  "type": "paper",
+  "title": "Learning to Learn Experiential Knowledge",
+  "authors": [
+    "Tong Chen",
+    "Teng Xiao",
+    "Mohan Cao",
+    "Chuanyang Jin",
+    "Faeze Brahman",
+    "Akari Asai",
+    "Hannaneh Hajishirzi",
+    "Luke Zettlemoyer"
+  ],
+  "date": "2026-12-03",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.06319",
+  "url": "https://arxiv.org/abs/2612.06319",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 7,
+  "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future tasks. We therefore propose to learn the memory update policy from outcomes on later tasks, using a minimal harness that leaves the model free to decide what to retain. Our method, NoteTaker, trains a notebook model that rewrites a persistent notebook after each task, in two stages: SFT on teacher-generated notebook updates, followed by RL on short task streams, where each update receives credit only from the rewards of subsequent tasks it can influence. On 40-task streams from AppWorld, ALFWorld, and MiniGrid, with Qwen3.5-9B solving the tasks, our trained 9B notebook model raises average held-out success from 33.6 to 53.8, outperforming prior memory harnesses paired with the untrained model, as well as several much larger notebook models. These gains also transfer to held-out tools and environments, to trajectories from other task models, to streams longer than those seen in training, and to other benchmarks in most cases. Our analysis shows that our causal accumulated reward learns more efficiently than the trajectory-outcome and next-task rewards used in prior work, since knowledge often pays off several tasks later.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.06319"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Learning to Learn Experiential Knowledge?",
+    "Tell me about Learning to Learn Experiential Knowledge"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-06T04:40:44.638Z",
+    "status": "proposed",
+    "confidence": 0.5,
+    "reason": "Matched keywords: language model, rag, benchmark. 8 authors. Categories: cs.CL, cs.LG, cs.CL."
+  }
+}

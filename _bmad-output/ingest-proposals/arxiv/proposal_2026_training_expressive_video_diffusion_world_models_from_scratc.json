@@ -1,0 +1,37 @@
+{
+  "id": "paper_2026_training_expressive_video_diffusion_world_models_from_scratc",
+  "type": "paper",
+  "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+  "authors": [
+    "Jerry Xiong",
+    "Ying Shen",
+    "Ismini Lourentzou"
+  ],
+  "date": "2026-12-03",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.06312",
+  "url": "https://arxiv.org/abs/2612.06312",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 7,
+  "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.06312"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours?",
+    "Tell me about Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-06T04:40:44.638Z",
+    "status": "proposed",
+    "confidence": 0.55,
+    "reason": "Matched keywords: diffusion, fine-tuning, world model, rag. 3 authors. Categories: cs.CV, cs.AI, cs.CV."
+  }
+}

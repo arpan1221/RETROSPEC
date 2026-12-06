@@ -1,0 +1,35 @@
+{
+  "id": "paper_2026_a_dynamical_systems_theory_of_rewardmodulated_learning_in_li",
+  "type": "paper",
+  "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+  "authors": [
+    "Dimitra Maoutsa"
+  ],
+  "date": "2026-12-03",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.06281",
+  "url": "https://arxiv.org/abs/2612.06281",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.06281"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is A dynamical systems theory of reward-modulated learning in linear recurrent networks?",
+    "Tell me about A dynamical systems theory of reward-modulated learning in linear recurrent networks"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-06T04:40:44.641Z",
+    "status": "proposed",
+    "confidence": 0.25,
+    "reason": "Matched keywords: alignment. 1 authors. Categories: q-bio.NC, cond-mat.dis-nn, cond-mat.stat-mech, cs.LG, math.DS, q-bio.NC."
+  }
+}

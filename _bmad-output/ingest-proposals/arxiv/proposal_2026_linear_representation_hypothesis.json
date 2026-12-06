@@ -1,0 +1,36 @@
+{
+  "id": "paper_2026_linear_representation_hypothesis",
+  "type": "paper",
+  "title": "Linear? Representation? Hypothesis?",
+  "authors": [
+    "Benjamin Heinzerling",
+    "Kentaro Inui"
+  ],
+  "date": "2026-12-03",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.06321",
+  "url": "https://arxiv.org/abs/2612.06321",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly supports linear decodability, with more variable findings for geometry, transfer, and behavioral control. We illustrate these distinctions through experiments on number representations, finding accurate decoding alongside limited transfer across prompts and unsuccessful interventions based on probe predictions. Our framework can help contextualize existing findings and guide experiments that test explicit representational claims. Since many of these distinctions are independent of linearity, we expect the framework to be useful beyond the LRH.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.06321"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Linear? Representation? Hypothesis??",
+    "Tell me about Linear? Representation? Hypothesis?"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-06T04:40:44.637Z",
+    "status": "proposed",
+    "confidence": 0.25,
+    "reason": "Matched keywords: prompt. 2 authors. Categories: cs.CL, cs.CL."
+  }
+}

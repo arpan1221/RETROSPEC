@@ -1,0 +1,36 @@
+{
+  "id": "paper_2026_mindi_the_missing_instance_dimension_in_visual_foundation_mo",
+  "type": "paper",
+  "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+  "authors": [
+    "Florent Chiaroni",
+    "Ola Ahmad"
+  ],
+  "date": "2026-12-03",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.06304",
+  "url": "https://arxiv.org/abs/2612.06304",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.06304"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is MINDI: The Missing Instance Dimension in Visual Foundation Models?",
+    "Tell me about MINDI: The Missing Instance Dimension in Visual Foundation Models"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-06T04:40:44.639Z",
+    "status": "proposed",
+    "confidence": 0.2,
+    "reason": "Matched keywords: benchmark, foundation model. 2 authors. Categories: cs.CV, cs.AI, cs.CV."
+  }
+}
