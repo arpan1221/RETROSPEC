@@ -1,0 +1,38 @@
+{
+  "id": "paper_2026_atlas_agentic_asr_tuning_for_research_labor_scaling",
+  "type": "paper",
+  "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+  "authors": [
+    "Masao Someki",
+    "Samuele Cornell",
+    "Kuang-Da Wang",
+    "Shinji Watanabe"
+  ],
+  "date": "2026-12-10",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.17287",
+  "url": "https://arxiv.org/abs/2612.17287",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \\textit{A}gentic ASR \\textit{T}uning for Research \\textit{LA}bor \\textit{S}caling (\\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions. We evaluate ATLAS in two complementary settings: low-resource ASR tasks on seven languages for assessing the agent's capability to autonomously adapt systems, and the 100-hour subset of LibriSpeech as a controlled setting for analyzing compute and research labor efficiency. We compare against Optuna, a standard hyperparameter-optimization framework, zero-shot multilingual ASR baselines and expert human tuning in terms of ASR performance. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.17287"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is ATLAS: Agentic ASR Tuning for Research Labor Scaling?",
+    "Tell me about ATLAS: Agentic ASR Tuning for Research Labor Scaling"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-13T10:37:49.695Z",
+    "status": "proposed",
+    "confidence": 0.2,
+    "reason": "Matched keywords: agent, agentic. 4 authors. Categories: cs.CL, eess.AS, cs.CL."
+  }
+}

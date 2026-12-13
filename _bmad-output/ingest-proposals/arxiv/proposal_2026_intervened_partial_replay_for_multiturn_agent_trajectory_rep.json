@@ -1,0 +1,38 @@
+{
+  "id": "paper_2026_intervened_partial_replay_for_multiturn_agent_trajectory_rep",
+  "type": "paper",
+  "title": "Intervened partial replay for multi-turn agent trajectory repair",
+  "authors": [
+    "Hanav Modasiya",
+    "R. Patrick Xian",
+    "Ahmed Alaa",
+    "Reza Abbasi-Asl"
+  ],
+  "date": "2026-12-10",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.17271",
+  "url": "https://arxiv.org/abs/2612.17271",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local insertion fixes through agent-agent interactions. Inspired by repair mechanisms in conversations and programs, we propose an offline replay method to produce quality instruction interventions using best-of-N sampling, which induce behavioral changes in the agent trajectory leading to repair. Our replay-based approach delegates trajectory intervention to a separate agent, thereby eliminating the cognitive capacity needed for self-initiated repair. Using a single, localized feedback around the failure onset within the agent trajectory, we reduce the inference cost and demonstrate significant performance improvement on existing long-horizon agent tasks without any model capability enhancement, as quantified by the success rate and turn-indexed survival metrics. The results offer insights to designing verbalized controls to shape multiagent interactions that underlie many existing AI agent operations.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.17271"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Intervened partial replay for multi-turn agent trajectory repair?",
+    "Tell me about Intervened partial replay for multi-turn agent trajectory repair"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-13T10:37:49.696Z",
+    "status": "proposed",
+    "confidence": 0.25,
+    "reason": "Matched keywords: agent. 4 authors. Categories: cs.AI, cs.CL, cs.MA, cs.AI."
+  }
+}

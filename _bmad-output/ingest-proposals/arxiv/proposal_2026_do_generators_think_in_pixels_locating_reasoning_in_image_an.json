@@ -1,0 +1,39 @@
+{
+  "id": "paper_2026_do_generators_think_in_pixels_locating_reasoning_in_image_an",
+  "type": "paper",
+  "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+  "authors": [
+    "Qianqi Yan",
+    "Jinru Han",
+    "Kaizhi Zheng",
+    "Yuhang Gan",
+    "Xin Eric Wang"
+  ],
+  "date": "2026-12-10",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.17285",
+  "url": "https://arxiv.org/abs/2612.17285",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words. We test generators grouped by where reasoning can happen: in the denoiser, in a vision-language encoder, or in written text. Only one model solves text and visual math, and it does so by reasoning in text and rewriting the task into an instruction that states the answer; all others, including a unified model with its thinking mode on, solve almost nothing. Yet the same models draw a given answer most of the time, and one model's thinking trace states the correct answer for 28% of numeric problems while its image shows none of them; the successful model draws the value its rewritten instruction states in 98% of filled answer boxes. Apparent solving in pixels is mostly a shortcut: models solve the mazes whose path follows the outer corridor and few others, and given the full solution they still cannot draw ARC grids or Queens boards. Today's generators reason in words, not pixels, and fail most at carrying the answer from words to the image.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.17285"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators?",
+    "Tell me about Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-13T10:37:49.696Z",
+    "status": "proposed",
+    "confidence": 0.2,
+    "reason": "Matched keywords: benchmark, reasoning. 5 authors. Categories: cs.CV, cs.AI, cs.CV."
+  }
+}
