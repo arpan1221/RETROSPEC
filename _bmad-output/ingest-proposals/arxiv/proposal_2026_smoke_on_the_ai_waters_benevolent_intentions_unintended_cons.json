@@ -1,0 +1,35 @@
+{
+  "id": "paper_2026_smoke_on_the_ai_waters_benevolent_intentions_unintended_cons",
+  "type": "paper",
+  "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+  "authors": [
+    "Augusto Camargo"
+  ],
+  "date": "2026-12-10",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.17306",
+  "url": "https://arxiv.org/abs/2612.17306",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 6,
+  "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them. This perspective examines alignment through seven representational shifts drawing on sociology, industrial history, urban planning, oncology, and philosophy of technology. The tobacco precedent distinguishes declared benevolence from independently supported assurance; urban planning separates operational safety from contested social purposes; oncology motivates differentiated risk assessment and adaptive intervention. A dialogue with Shannon Vallor's AI mirror raises questions about human agency and, drawing on her published talk abstract, epistemic dispossession. Demis Hassabis's call for research outside technology companies connects technical safeguards with independent scrutiny. Each shift makes its assumptions, questions, and limits explicit. Building on work on normative and technical alignment, the article develops a definition-matching distinction, five conceptual propositions, and a Dual Alignment Framework. The framework examines system behavior alongside institutional accountability: who can authorize, contest, and revise objectives, and what evidence supports confidence in the resulting behavior? Reliable behavior and legitimate objective-setting require distinct but interacting forms of scrutiny. The contribution is an analytical instrument for AI safety and governance, not an empirically validated solution. Its analogies establish neither equivalence between industries nor the effectiveness of proposed interventions.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.17306"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts?",
+    "Tell me about Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-13T10:37:49.694Z",
+    "status": "proposed",
+    "confidence": 0.35,
+    "reason": "Matched keywords: alignment, safety. 1 authors. Categories: cs.AI, cs.CY, cs.AI."
+  }
+}

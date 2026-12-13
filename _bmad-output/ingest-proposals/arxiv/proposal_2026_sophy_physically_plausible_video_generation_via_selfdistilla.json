@@ -1,0 +1,39 @@
+{
+  "id": "paper_2026_sophy_physically_plausible_video_generation_via_selfdistilla",
+  "type": "paper",
+  "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+  "authors": [
+    "Md Haider Zama",
+    "David Romero",
+    "Salman Khan",
+    "Ivan Laptev",
+    "Fabio Pizzati"
+  ],
+  "date": "2026-12-10",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.17344",
+  "url": "https://arxiv.org/abs/2612.17344",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 6,
+  "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.17344"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is SoPhy: Physically Plausible Video Generation via Self-Distillation?",
+    "Tell me about SoPhy: Physically Plausible Video Generation via Self-Distillation"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-13T10:37:49.691Z",
+    "status": "proposed",
+    "confidence": 0.45,
+    "reason": "Matched keywords: diffusion, alignment, rag. 5 authors. Categories: cs.CV, cs.LG, cs.CV."
+  }
+}
