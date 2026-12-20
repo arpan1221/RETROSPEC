@@ -1,0 +1,39 @@
+{
+  "id": "paper_2026_selfsparsifying_representations_in_jointembedding_predictive",
+  "type": "paper",
+  "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+  "authors": [
+    "Shravan Venkatraman",
+    "Abdelrahman Shaker",
+    "Rao Muhammad Anwer",
+    "Salman Khan",
+    "Fahad Khan"
+  ],
+  "date": "2026-12-17",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.29447",
+  "url": "https://arxiv.org/abs/2612.29447",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\\sim 96\\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\\times$ faster exact search on CPU and $3.1\\times$ faster on GPU, with a $10\\times$ smaller index.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.29447"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Self-Sparsifying Representations in Joint-Embedding Predictive Architectures?",
+    "Tell me about Self-Sparsifying Representations in Joint-Embedding Predictive Architectures"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-20T02:41:18.838Z",
+    "status": "proposed",
+    "confidence": 0.25,
+    "reason": "Matched keywords: rag. 5 authors. Categories: cs.CV, cs.LG, cs.CV."
+  }
+}

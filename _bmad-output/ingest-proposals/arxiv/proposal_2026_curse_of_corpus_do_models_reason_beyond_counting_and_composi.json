@@ -1,0 +1,38 @@
+{
+  "id": "paper_2026_curse_of_corpus_do_models_reason_beyond_counting_and_composi",
+  "type": "paper",
+  "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+  "authors": [
+    "Subrata Ashe",
+    "Thomas Rochman",
+    "Naren Nallapareddy",
+    "Adhithya Ravichandran"
+  ],
+  "date": "2026-12-17",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.29403",
+  "url": "https://arxiv.org/abs/2612.29403",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On our held-out set under absorbing labels, 93.84% of the pairs compare steps from different corpora, and a scorer that reads no text and knows only the corpus, fit on a separate split, reaches pooled AUROC 0.9228, against 0.9151 for a fine-tuned 31B verifier. Imposing absorbing labels on otherwise identical data raises the AUROC of a position-only score by as much as 0.3124. We propose A[hazard], a family of first-error metrics whose headline form keeps each solution only up to its first error and compares that error only with correct steps from the same corpus, at the same position, in solutions of the same length. Any scorer built from corpus, position and length then scores exactly 0.5, while two trained verifiers keep 0.7723 and 0.7304. In a pre-specified best-of-8 test, graded only by final answers, 19 pairs of scorers differ clearly in how often they pick a correct solution. The headline agrees with the test on 18 of these pairs, and pooled AUROC on at most 13. AUROC averaged over corpora agrees on all 19 with native labels but on as few as 11 with absorbing labels, while the headline is the same under either labeling.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.29403"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Curse of Corpus: Do Models Reason Beyond Counting and Composition??",
+    "Tell me about Curse of Corpus: Do Models Reason Beyond Counting and Composition?"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-20T02:41:18.842Z",
+    "status": "proposed",
+    "confidence": 0.2,
+    "reason": "Matched keywords: rag, reasoning. 4 authors. Categories: cs.AI, cs.LG, cs.AI."
+  }
+}

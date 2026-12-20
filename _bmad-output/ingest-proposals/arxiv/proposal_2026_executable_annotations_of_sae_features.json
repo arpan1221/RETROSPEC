@@ -1,0 +1,35 @@
+{
+  "id": "paper_2026_executable_annotations_of_sae_features",
+  "type": "paper",
+  "title": "Executable annotations of SAE features",
+  "authors": [
+    "Aditya N. Singh"
+  ],
+  "date": "2026-12-17",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.29416",
+  "url": "https://arxiv.org/abs/2612.29416",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.29416"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Executable annotations of SAE features?",
+    "Tell me about Executable annotations of SAE features"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-20T02:41:18.840Z",
+    "status": "proposed",
+    "confidence": 0.3,
+    "reason": "Matched keywords: language model, llm, benchmark. 1 authors. Categories: cs.LG, cs.AI, cs.CL, cs.LG."
+  }
+}
