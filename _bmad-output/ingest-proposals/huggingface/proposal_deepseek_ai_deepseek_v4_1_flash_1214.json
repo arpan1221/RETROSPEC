@@ -1,0 +1,43 @@
+{
+  "id": "model_deepseek_v4_1_flash_1214",
+  "type": "model",
+  "name": "DeepSeek-V4.1-Flash-1214",
+  "organization": "org_deepseek",
+  "release_date": "2026-12-12",
+  "architecture": "decoder_only_transformer",
+  "parameter_count": "unknown",
+  "training_approach": "unknown",
+  "parent_models": [],
+  "child_models": [],
+  "key_innovations": [],
+  "benchmark_highlights": {},
+  "lineage_path": "",
+  "significance": 9,
+  "cultural_impact": "",
+  "_meta": {
+    "source": "huggingface",
+    "ingested_at": "2026-12-20T02:41:19.030Z",
+    "status": "proposed",
+    "confidence": 0.8,
+    "reason": "Notable org: deepseek-ai. High downloads: 110,420. Very high likes: 4095. Trending on HuggingFace.",
+    "huggingface_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "huggingface_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "downloads": 110420,
+    "likes": 4095,
+    "tags": [
+      "transformers",
+      "safetensors",
+      "deepseek_v41",
+      "text-generation",
+      "image-text-to-text",
+      "conversational",
+      "license:mit",
+      "eval-results",
+      "endpoints_compatible",
+      "8-bit",
+      "fp8",
+      "deploy:azure",
+      "region:us"
+    ]
+  }
+}

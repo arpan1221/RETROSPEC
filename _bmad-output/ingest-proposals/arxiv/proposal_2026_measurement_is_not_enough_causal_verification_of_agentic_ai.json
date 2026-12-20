@@ -1,0 +1,35 @@
+{
+  "id": "paper_2026_measurement_is_not_enough_causal_verification_of_agentic_ai",
+  "type": "paper",
+  "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+  "authors": [
+    "Sebastian Benthall"
+  ],
+  "date": "2026-12-17",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.29395",
+  "url": "https://arxiv.org/abs/2612.29395",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 6,
+  "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under what conditions an external verifier can determine that an agentic AI system is loyal or careful. We model the system, its user, and its environment as a structural causal model and define loyalty and care as properties of interventional distributions on the model. Our analysis shows what a verifier must know to identify these properties. We show that observations of the deployed system are not enough, even with unlimited data, and that a user's own observations are insufficient. When there is a lack of overlap in realized variables under alternate deployments, additional knowledge about harness or world mechanisms is needed for verification. We illustrate the results with a chatbot that fails a user in crisis and a harness that inserts advertising into an otherwise loyal model's recommendations.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.29395"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility?",
+    "Tell me about Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-20T02:41:18.844Z",
+    "status": "proposed",
+    "confidence": 0.35,
+    "reason": "Matched keywords: agent, agentic. 1 authors. Categories: cs.AI, cs.AI."
+  }
+}

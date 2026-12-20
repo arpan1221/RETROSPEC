@@ -1,0 +1,44 @@
+{
+  "id": "paper_2026_evidrl_efficient_longvideo_reinforcement_learning_through_cr",
+  "type": "paper",
+  "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+  "authors": [
+    "Fanzhe Yan",
+    "An Wang",
+    "Hankun Dai",
+    "Ming Hu",
+    "Jiaqi Yu",
+    "Xuanyu Zheng",
+    "Kaiyu Jiang",
+    "Bin Wen",
+    "Lin Wang",
+    "Chengru Song"
+  ],
+  "date": "2026-12-17",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.29397",
+  "url": "https://arxiv.org/abs/2612.29397",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 6,
+  "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of $2.94\\times$ and $2.90\\times$, respectively, over a verl 0.9.1 baseline.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.29397"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration?",
+    "Tell me about EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-20T02:41:18.843Z",
+    "status": "proposed",
+    "confidence": 0.35,
+    "reason": "Matched keywords: language model, reinforcement learning, prompt. 10 authors. Categories: cs.LG, cs.CV, cs.LG."
+  }
+}
