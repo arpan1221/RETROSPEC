@@ -1,0 +1,38 @@
+{
+  "id": "paper_2026_crosscarrier_composition_attacks_a_novel_attack_surface_in_p",
+  "type": "paper",
+  "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+  "authors": [
+    "Muchan Deng",
+    "Xiaoyu Zhang",
+    "Shuai Wang",
+    "Chao Shen"
+  ],
+  "date": "2026-12-24",
+  "venue": "arXiv preprint",
+  "arxiv_id": "2612.41397",
+  "url": "https://arxiv.org/abs/2612.41397",
+  "citation_count_approx": 0,
+  "epoch": "10_agentic_era",
+  "significance": 5,
+  "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier. In this paper, we reveal cross-carrier composition attacks, a new class of threats in which two modified components from different carriers each pass their own security review and cause no violation individually, yet violate a security boundary when used together in a single task. To study this attack surface systematically, we specify the threat model and build CrossCraft, an automated red-teaming framework. CrossCraft decomposes a target violation into complementary parts and embeds them in existing components from two different carriers. It further maintains a generation memory that accumulates validation feedback to guide later attempts. Across all three carrier pairings, the attacks constructed by CrossCraft succeed in 50.8% of the runs on a held-out model, both components of every pair evade the state-of-the-art detectors for their carriers, and the completion rate of the modified components on their original tasks drops by only 2.8% in absolute terms. We therefore call on the community to recognize this emerging attack surface and develop defenses against harmful interactions across carriers.",
+  "key_contributions": [
+    "See full paper: https://arxiv.org/abs/2612.41397"
+  ],
+  "preceded_by": [],
+  "succeeded_by": [],
+  "related_events": [],
+  "related_concepts": [],
+  "impact": "To be determined upon review.",
+  "query_hooks": [
+    "What is Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses?",
+    "Tell me about Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses"
+  ],
+  "_meta": {
+    "source": "arxiv",
+    "ingested_at": "2026-12-27T03:13:29.427Z",
+    "status": "proposed",
+    "confidence": 0.2,
+    "reason": "Matched keywords: llm, agent. 4 authors. Categories: cs.CR, cs.AI, cs.CL, cs.CR."
+  }
+}

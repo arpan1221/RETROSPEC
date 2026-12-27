@@ -1,0 +1,37 @@
+{
+  "id": "model_ornith_1_5_9b_gguf",
+  "type": "model",
+  "name": "Ornith-1.5-9B-GGUF",
+  "organization": "org_ornith_ai",
+  "release_date": "2026-08-19",
+  "architecture": "unknown",
+  "parameter_count": "unknown",
+  "training_approach": "unknown",
+  "parent_models": [],
+  "child_models": [],
+  "key_innovations": [],
+  "benchmark_highlights": {},
+  "lineage_path": "",
+  "significance": 8,
+  "cultural_impact": "",
+  "_meta": {
+    "source": "huggingface",
+    "ingested_at": "2026-12-27T03:13:29.738Z",
+    "status": "proposed",
+    "confidence": 0.6,
+    "reason": "Very high downloads: 5,701,693. Very high likes: 3514. Trending on HuggingFace.",
+    "huggingface_id": "ornith-ai/Ornith-1.5-9B-GGUF",
+    "huggingface_url": "https://huggingface.co/ornith-ai/Ornith-1.5-9B-GGUF",
+    "downloads": 5701693,
+    "likes": 3514,
+    "tags": [
+      "transformers",
+      "gguf",
+      "text-generation",
+      "license:mit",
+      "endpoints_compatible",
+      "region:us",
+      "conversational"
+    ]
+  }
+}
